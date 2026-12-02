@@ -1,25 +1,25 @@
 class BladeCli < Formula
   desc "Fast, Node-free linter for Laravel Blade templates"
   homepage "https://roderio.github.io/blade-rs/"
-  version "0.1.0"
+  version "0.1.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/roderio/blade-rs/releases/download/v0.1.0/blade-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "df86d084fa34dfcee00781fae5f175e8930ef81a9d26a93c58cf357c178c2bde"
+      url "https://github.com/roderio/blade-rs/releases/download/v0.1.1/blade-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "58dc079e9fd9d955628759ba756c82208fe5728d60571946f209a5feedb348a6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/roderio/blade-rs/releases/download/v0.1.0/blade-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "1fb644cb4cb5221ab4557f2581683fb713e428395df3df3b8018eae02b56f66c"
+      url "https://github.com/roderio/blade-rs/releases/download/v0.1.1/blade-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "5a2b6233116275d288915a10e35dc26fef1be799eb3774ee7f467811e46ba500"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/roderio/blade-rs/releases/download/v0.1.0/blade-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "68373b0d19a4b6047b5b03618aa164ff37dc3ea872dd9bb3a8547f25d554344c"
+      url "https://github.com/roderio/blade-rs/releases/download/v0.1.1/blade-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3b3e555e032d4ed2793555836a9af1c63ccbefa00dbb868c10c9eb0c13c206d9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/roderio/blade-rs/releases/download/v0.1.0/blade-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4dde81e729e3b5f5eac4c26fc728ff0f2e85f659b004ec61a767c2c3bf193afa"
+      url "https://github.com/roderio/blade-rs/releases/download/v0.1.1/blade-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2bb1c5a85d7c1c63200ec22c8aace1f48007fc54016f8339f7e1af3f73dba51d"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
