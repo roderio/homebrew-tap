@@ -1,25 +1,25 @@
 class BladeCli < Formula
-  desc "Fast, Node-free linter for Laravel Blade templates"
+  desc "Fast, Node-free linter and formatter for Laravel Blade templates"
   homepage "https://roderio.github.io/blade-rs/"
-  version "0.1.1"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/roderio/blade-rs/releases/download/v0.1.1/blade-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "58dc079e9fd9d955628759ba756c82208fe5728d60571946f209a5feedb348a6"
+      url "https://github.com/roderio/blade-rs/releases/download/v0.2.0/blade-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "bb845ab64c0a0d030d53411fe0bd2136a06e0eeb0bede3c1b18444f8a7286aef"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/roderio/blade-rs/releases/download/v0.1.1/blade-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "5a2b6233116275d288915a10e35dc26fef1be799eb3774ee7f467811e46ba500"
+      url "https://github.com/roderio/blade-rs/releases/download/v0.2.0/blade-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "56aba0461d4d713908e0d898a5ef3bbf32dfb99834dbff3c77b4ded1cf60248c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/roderio/blade-rs/releases/download/v0.1.1/blade-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3b3e555e032d4ed2793555836a9af1c63ccbefa00dbb868c10c9eb0c13c206d9"
+      url "https://github.com/roderio/blade-rs/releases/download/v0.2.0/blade-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7552903509763e5924d55a76e6165169044573cda2bc71efac6182502a5aa8a5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/roderio/blade-rs/releases/download/v0.1.1/blade-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2bb1c5a85d7c1c63200ec22c8aace1f48007fc54016f8339f7e1af3f73dba51d"
+      url "https://github.com/roderio/blade-rs/releases/download/v0.2.0/blade-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "649eb47b45bac442499ac20bd99813c47140beb363e20666f6219b6320a6c1bc"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
